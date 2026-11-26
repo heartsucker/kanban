@@ -1,0 +1,62 @@
+[planka]
+url = "http://localhost:8080"
+username = "user"
+# or: password_env = "PLANKA_PASSWORD" / api_key_env = "PLANKA_API_KEY"
+password = "user"
+project = "Everything"
+board = "Everything"
+new_list = "Triage"
+done_list = "Done"
+labels = ["coding"]
+
+[[github]]
+name = "github-heartsucker"
+token_env = "GITHUB_TOKEN_HEARTSUCKER"
+# all repos owned by these users
+users = ["heartsucker"]
+# all repos of these orgs
+orgs = []
+# individual repos
+repos = []
+labels = []
+include_forks = false
+# api_url = "https://github.example.com/api/v3"   # GitHub Enterprise
+
+[[gitlab]]
+name = "gitlab-anarchive"
+url = "https://gitlab.com"
+token_env = "GITLAB_TOKEN_ANARCHIVE"
+# all projects of these users
+users = ["anarchist-archive"]
+# all projects of these groups (incl. subgroups)
+groups = []
+# individual projects (full path)
+projects = ["scrappy-capy-distro/ulm5"]
+labels = []
+include_forks = false
+
+# [[gitlab]]
+# name = "gitlab-hakan"
+# url = "https://gitlab.com"
+# token_env = "GITLAB_TOKEN_HAKAN"
+# # all projects of these users
+# users = ["hakan-geijer"]
+# # all projects of these groups (incl. subgroups)
+# groups = []
+# # individual projects (full path)
+# projects = []
+# labels = []
+# include_forks = false
+#
+# [[gitlab]]
+# name = "gitlab-scrappy-capy"
+# url = "https://gitlab.com"
+# token_env = "GITLAB_TOKEN_SCRAPPY"
+# # all projects of these users
+# users = ["scrappy-capy-distro"]
+# # all projects of these groups (incl. subgroups)
+# groups = []
+# # individual projects (full path)
+# projects = []
+# labels = []
+# include_forks = false

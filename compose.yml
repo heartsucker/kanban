@@ -1,0 +1,36 @@
+---
+services:
+  planka:
+    image: ghcr.io/plankanban/planka:2.3.1
+    restart: on-failure
+    volumes:
+      - ./planka-data/:/app/data/
+    ports:
+      - 127.0.0.1:8080:1337
+    environment:
+      BASE_URL: http://localhost:8080
+      DATABASE_URL: postgresql://postgres:postgres@postgres/planka
+      SECRET_KEY: randombullshit12341234123412341234
+      DEFAULT_ADMIN_EMAIL: user@example.invalid
+      DEFAULT_ADMIN_PASSWORD: user
+      DEFAULT_ADMIN_NAME: User
+      DEFAULT_ADMIN_USERNAME: user
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  postgres:
+    image: docker.io/postgres:19-alpine
+    restart: on-failure
+    volumes:
+      - ./pg-19/:/var/lib/postgresql/
+    environment:
+      POSTGRES_DB: planka
+      POSTGRES_PASSWORD: postgres
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "planka"]
+      interval: 30s
+      timeout: 1s
+      retries: 5
+      start_period: 5s
+      start_interval: 0.1s
