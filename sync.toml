@@ -7,7 +7,7 @@ project = "Everything"
 board = "Everything"
 new_list = "Triage"
 done_list = "Done"
-labels = ["coding"]
+labels = ["Coding"]
 
 [[github]]
 name = "github-heartsucker"
@@ -35,28 +35,28 @@ projects = ["scrappy-capy-distro/ulm5"]
 labels = []
 include_forks = false
 
-# [[gitlab]]
-# name = "gitlab-hakan"
-# url = "https://gitlab.com"
-# token_env = "GITLAB_TOKEN_HAKAN"
-# # all projects of these users
-# users = ["hakan-geijer"]
-# # all projects of these groups (incl. subgroups)
-# groups = []
-# # individual projects (full path)
-# projects = []
-# labels = []
-# include_forks = false
-#
-# [[gitlab]]
-# name = "gitlab-scrappy-capy"
-# url = "https://gitlab.com"
-# token_env = "GITLAB_TOKEN_SCRAPPY"
-# # all projects of these users
-# users = ["scrappy-capy-distro"]
-# # all projects of these groups (incl. subgroups)
-# groups = []
-# # individual projects (full path)
-# projects = []
-# labels = []
-# include_forks = false
+[[gitlab]]
+name = "gitlab-hakan"
+url = "https://gitlab.com"
+token_env = "GITLAB_TOKEN_HAKAN"
+# all projects of these users
+users = ["hakan-geijer"]
+# all projects of these groups (incl. subgroups)
+groups = []
+# individual projects (full path)
+projects = []
+labels = []
+include_forks = false
+
+[[gitlab]]
+name = "gitlab-scrappy-capy"
+url = "https://gitlab.com"
+token_env = "GITLAB_TOKEN_SCRAPPY"
+# all projects of these users
+users = ["scrappy-capy-distro"]
+# all projects of these groups (incl. subgroups)
+groups = []
+# individual projects (full path)
+projects = []
+labels = []
+include_forks = false
